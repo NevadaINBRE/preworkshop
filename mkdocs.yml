@@ -1,0 +1,57 @@
+site_name: Nevada Bioinformatics Center - Pre-Workshop Materials
+site_url: https://nevadainbre.github.io/preworkshop/
+
+repo_name: NevadaINBRE/preworkshop
+repo_url: https://github.com/NevadaINBRE/preworkshop
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  logo: images/university-logo.svg
+  favicon: images/university-logo.svg
+  palette:
+    primary: custom
+    accent: blue
+  features:
+    - content.code.copy
+    - content.code.annotate
+    - navigation.top
+    - navigation.footer
+
+copyright: Copyright &copy; 2026 University of Nevada, Reno
+
+extra_css:
+  - stylesheets/custom.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - javascripts/sidebar-toggle.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.arithmatex:
+      generic: true
+  - toc:
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower-ascii
+
+extra:
+  version:
+    provider: mike
+
+nav:
+  - Welcome: index.md
+  - Software Installation:
+    - WSL (Windows): wsl.md
+    - Conda (Miniforge): conda.md
+    - Docker: docker.md
+  - Workshop Primers:
+    - RNA-seq & Proteomics Bootcamp: RNAseq_Proteomics_Bootcamp_Primer.md
