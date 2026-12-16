@@ -9,6 +9,7 @@ Please follow the specific installation guides and primer readings indicated in 
 * **[WSL (Windows)](wsl.md):** Install Windows Subsystem for Linux (Ubuntu terminal) for Windows users.
 * **[Conda (Miniforge)](conda.md):** Set up the Miniforge Conda package and environment manager for installing bioinformatics tools.
 * **[Docker](docker.md):** Create a Docker Hub account and install Docker Desktop.
+* **[R and RStudio](R_RStudio.md):** Install R, RStudio, and the R packages used in the introduction to R workshop.
 
 ## Workshop Primers
 
