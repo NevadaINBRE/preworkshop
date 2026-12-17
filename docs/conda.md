@@ -13,7 +13,7 @@ Look at the newest available assets to download listed towards the top of the pa
 
 === "Windows"
     Download **Miniforge-VERSION-Linux-x86_64.sh** with the following command from within your **Ubuntu** WSL terminal.
-    *(Yes, you are on a Windows computer downloading a Linux version of the installer—this is because you are installing it inside your Ubuntu WSL terminal.)*
+    *(Yes, you are on a Windows computer downloading a Linux version of the installer. This is because you are installing it inside your Ubuntu WSL terminal.)*
 
     First, right-click on the appropriate release and choose **Copy Link**.
     Second, open up an **Ubuntu** WSL terminal and run the following command:
@@ -28,7 +28,7 @@ Look at the newest available assets to download listed towards the top of the pa
     bash Miniforge-VERSION-Linux-x86_64.sh
     ```
 
-    You will first need to review the license agreement. Use either the down arrow key or space bar to navigate to the bottom of the license agreement. Type **yes** to accept the agreement and start the installation process. Choose the installation location—the default location should be fine, so press **enter** here. Next, you will notice files being downloaded. Once complete, it will ask you if you would like it to perform initialization. Type **yes**.
+    You will first need to review the license agreement. Use either the down arrow key or space bar to navigate to the bottom of the license agreement. Type **yes** to accept the agreement and start the installation process. Choose the installation location. The default location should be fine, so press **enter** here. Next, you will notice files being downloaded. Once complete, it will ask you if you would like it to perform initialization. Type **yes**.
 
     The Conda installation process should now be complete and bring you back to the command prompt (you should also see green text signifying it completed successfully). However, you will need to reload your environment to load the newly installed Conda configurations. The easiest way is to close the terminal window and open a new one by launching the **Ubuntu** program. You should now see `(base)` at the beginning of your command prompt. Alternatively, you can source your `.bashrc` configuration file:
 
@@ -53,7 +53,7 @@ Look at the newest available assets to download listed towards the top of the pa
     bash Miniforge-VERSION-MacOSX-arm64.sh
     ```
 
-    You will first need to review the license agreement. Use either the down arrow key or space bar to navigate to the bottom of the license agreement. Type **yes** to accept the agreement and start the installation process. Choose the installation location—the default location should be fine, so press **enter** here. Next, you will notice files being downloaded. Once complete, it will ask you if you would like it to perform initialization. Type **yes**.
+    You will first need to review the license agreement. Use either the down arrow key or space bar to navigate to the bottom of the license agreement. Type **yes** to accept the agreement and start the installation process. Choose the installation location. The default location should be fine, so press **enter** here. Next, you will notice files being downloaded. Once complete, it will ask you if you would like it to perform initialization. Type **yes**.
 
     The Conda installation process should now be complete and bring you back to the command prompt (you should also see green text signifying it completed successfully). However, you will need to reload your environment to load the newly installed Conda configurations. The easiest way is to close the terminal window and open a new one by launching the **Terminal** program. You should now see `(base)` at the beginning of your command prompt. Alternatively, you can source your `.zshrc` configuration file:
 
@@ -83,7 +83,7 @@ Look at the newest available assets to download listed towards the top of the pa
     bash Miniforge-VERSION-Linux-x86_64.sh
     ```
 
-    You will first need to review the license agreement. Use either the down arrow key or space bar to navigate to the bottom of the license agreement. Type **yes** to accept the agreement and start the installation process. Choose the installation location—the default location should be fine, so press **enter** here. Next, you will notice files being downloaded. Once complete, it will ask you if you would like it to perform initialization. Type **yes**.
+    You will first need to review the license agreement. Use either the down arrow key or space bar to navigate to the bottom of the license agreement. Type **yes** to accept the agreement and start the installation process. Choose the installation location. The default location should be fine, so press **enter** here. Next, you will notice files being downloaded. Once complete, it will ask you if you would like it to perform initialization. Type **yes**.
 
     The Conda installation process should now be complete and bring you back to the command prompt (you should also see green text signifying it completed successfully). However, you will need to reload your environment to load the newly installed Conda configurations. The easiest way is to close the terminal window and open a new one by launching the **Terminal** program. You should now see `(base)` at the beginning of your command prompt. Alternatively, you can source your `.bashrc` configuration file:
 

@@ -10,6 +10,7 @@ Please follow the specific installation guides and primer readings indicated in 
 * **[Conda (Miniforge)](conda.md):** Set up the Miniforge Conda package and environment manager for installing bioinformatics tools.
 * **[Docker](docker.md):** Create a Docker Hub account and install Docker Desktop.
 * **[R and RStudio](R_RStudio.md):** Install R, RStudio, and the R packages used in the introduction to R workshop.
+* **[Python and VS Code](python.md):** Verify your Conda Python installation, set up Visual Studio Code, and optionally configure GitHub Copilot.
 
 ## Workshop Primers
 
