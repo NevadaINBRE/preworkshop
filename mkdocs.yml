@@ -54,5 +54,6 @@ nav:
     - Conda (Miniforge): conda.md
     - Docker: docker.md
     - R and RStudio: R_RStudio.md
+    - Python and VS Code: python.md
   - Workshop Primers:
     - RNA-seq & Proteomics Bootcamp: RNAseq_Proteomics_Bootcamp_Primer.md
